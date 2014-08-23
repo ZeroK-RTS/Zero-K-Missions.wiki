@@ -47,7 +47,7 @@ The camera takes a closeup of **Ada**.
 
 ## Mission 2D
 ### Intro
-**Ada** teleports into a dusty field, looking into the distance. Suddenly, two chickens appear.
+**Ada** teleports into a dusty field, looking into the distance. Suddenly, two chickens appear. The intro music starts playing.
 
 **Sophia**: Whoa! Chickens!
 
@@ -80,6 +80,9 @@ The camera looks briefly at the Dragon, then takes a closeup of **Ada**.
 
 **Sophia**: Well done, Ada... but given the circumstances, I feel it would be unwise to hang around celebrating our victory.
 
+### Mission failure
+**Sophia**: What a disaster. Let's leave and never come back.
+
 ### Ada emergency teleport
 **Sophia**: Just in time! You almost got eaten alive there, Ada.
 
@@ -98,7 +101,7 @@ Sophia says the following lines when a turret is built for the first time:
 
 ## Mission 2M
 ### Intro
-**Ada** teleports onto a grey plateau. The wreckage of a destroyed base surrounds her. The camera pans over a red base on a similar plateau, being attacked by green jumpbots. The camera then looks over Ada's shoulder at the scene from a distance.
+**Ada** teleports onto a grey plateau. The wreckage of a destroyed base surrounds her. The camera pans over a red base on a similar plateau, being attacked by green jumpbots. The camera then looks over **Ada**'s shoulder at the scene from a distance.
 
 **Ada**: What's happening here, Sophia?
 
@@ -168,3 +171,77 @@ When an Outlaw is first built or resurrected, a number of enemy Glaives teleport
 
 ### Ada emergency teleport
 **Sophia**: Your command unit suffered critical damage. I have activated the emergency teleport to return you to the Eden.
+
+## Mission 3
+### Intro
+The camera pans over a large base while in nightvision scanner mode. Several shieldbots, base structures and Planetwars structures can be seen. The camera takes a closeup of a dropship factory in the center of the base, guarded by LLTs and a pair of Reapers. The camera then returns to normal mode and looks over **Ada**'s shoulder.
+
+**Ada**: Alright. Let's get what we came for and leave. The less shooting the better.
+
+**Sophia**: Wait. I'm picking something up-
+
+The camera shows some cloaky bots attacking an outpost. Behind them is **Odin**, a jumpcomm. The intro music starts playing.
+
+**Odin**: All will burn. None shall stand against us.
+
+The camera jumps back to **Ada**.
+
+**Sophia**: Oh, mortalis... it's the Valhallans!
+
+**Ada**: Impossible! They've been dead for centuries!
+
+**Sophia**: Famous last words, Ada. Let's not make them yours - get ready! We'll save the "minimum force" approach for another day.
+
+Control returns to the player.
+
+**Sophia**: Get our base up and running. It's time to break out the wheels.
+
+### Battle dialogue
+**Ada**: Why are you doing this?
+
+**Odin**: We are Valhalla. We rise again from our slumber with each new age, to do battle against the whole galaxy!
+
+**Ada**: With no thought for the consequences? All those people you've killed in your quest for glory?!
+
+**Odin**: The weak shall be culled. It is the way of the universe. Now stand, or fall!
+
+### Imperial defenders defeated
+**Sophia**: Good. Those jerks won't be back for a while.
+
+### Odin emergency teleport
+**Odin**: A temporary setback. You have not seen the last of us, mortal.
+
+### Ada emergency teleport
+**Sophia**: Emergency teleport successful. Please be more careful, Ada.
+
+### Planetwars structure destroyed
+**Sophia**: We're here to capture the base, Ada, not destroy it. Please be more careful.
+
+### Key Planetwars structure destroyed
+**Sophia**: Key facilities have been destroyed. The base is useless to us now.
+
+### Victory
+**Sophia**: Truimphant once more. You're getting really good at this, Ada.
+
+**Ada**: Thanks... I guess. Hopefully we don't have to do this again.
+
+**Sophia**: Sorry, Ada. But things are only going to get worse from here on out. For now, let's just get the facilities running and the Eden repaired.
+
+### Defeat
+**Sophia**: We've lost. Let's pull out while we can.
+
+### Unit tips
+Sophia says the following lines when the corresponding unit is built for the first time:
+* **Scorcher**: Scorchers. Get them up close and personal, and they'll melt your heart.
+* **Ravager**: Ah, the Ravager. Avatar of blitzkrieg tactics, the fastest hammer in the West.
+* **Slasher**: Slashers can't fire on the move, but when deployed they can mow down lighter units quite effectively indeed.
+* **Wolverine**: Wolverines. Curious things. But quite effective under the right circumstances, too.
+
+### Gameplay tip: Raiding
+**Sophia**: Get raiders sweeping the plains clean of enemy mexes regularly. We can't give them the chance to bring superior force to bear against us.
+
+### Gameplay tip: Overdrive
+**Sophia**: Remember to use the overdrive, Ada. It'll help us squeeze some precious extra metal from these mexes.
+
+### Gameplay tip: Fusion Reactor
+**Sophia**: Mind where you place those things, Ada. It can get really warm next to one of these when it goes off.
