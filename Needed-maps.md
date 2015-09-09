@@ -1,11 +1,11 @@
-Note: Current tutorials
+Note: Current tutorials may be broken up into more missions, each dealing with a smaller part of the game.
 
-# Tutorial 1
+## Tutorial 1
 * Linear map for run-and-gun. Should be long enough to lay at least two enemy positions along the path.
 * Consider a separate path where an AI ally and enemy fight each other, visible in the background (Sak's test tutorial mission on the asteroid has this).
 * Otherwise, something similar to current tutorial 1.
 
-# Tutorial 2
+## Tutorial 2
 https://sketch.io/render/sketch55f023d11855a.png
 * Linear map where different enemy types are encountered along the path, to be defeated with different unit types by the player.
 * The off-road part is mountains, too steep for bots.
