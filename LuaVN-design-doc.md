@@ -6,7 +6,7 @@ script = {
   prologue = {
     {"SetBackground", {image = "bg/bg1.png", animation = {type = "fadein", time = 0.5}}},
     {"PlayMusic", {track = "sound/music/2spooky4me.ogg", loop = true}},
-    {"AddText", {speakerID = "Ada", textID = "prologue1", instant = false}},
+    {"AddText", {speakerID = "Ada", textID = "prologue1", instant = false, pause = true}},
     {"AddSprite", {id = "sophia", image = "sprites/sophia2.png", position = {640, 0}, anchor = {800, 200}, animation = {}}
     {"JumpToScript", "prologue2"}
   },
@@ -23,9 +23,9 @@ script = {
     -- ...
   }
 },
-local localeID = "prologue"
+local scriptID = "prologue"    -- for knowing which localization file to load, where to go during save/load, etc.
 
-return script, localeID
+return scriptID, script
 ```
 
 Every `widget:Update(dt)`, the VN widget advances by `dt` seconds. If it is currently in an animation or writing text, it progresses accordingly. Else, it moves to the next item in the current script, unless the current action pauses at its end (e.g. text by default). Clicking will make it advance to the next part of the script.
