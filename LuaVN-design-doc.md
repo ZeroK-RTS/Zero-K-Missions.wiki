@@ -11,7 +11,7 @@ script = {
     {"JumpToScript", "prologue2"}
   },
   prologue2 = {
-    {"AnimateSprite", {id = "sophia", animation = {x = 200, y = 0, time = 1}},
+    {"AnimateSprite", {id = "sophia", animation = {x = 200, y = 0, time = 1, simultaneous = false}},
     {"PlaySound", {sound = "sound/sfx/shatter.wav"}},
     {"ShowChoices", 
       {
@@ -52,8 +52,18 @@ Waits for x seconds before progressing to the next item in the script.
 ### ShowChoices
 Creates a window with two or more buttons; the user clicks one to make a decision.
 
-## Example options
+## Widget tables
+### Sprites
+```Lua
+local sprites = {
+  sophia = {id = "sophia", image = "bla", position = {}, wantedPosition = {}, speed = 10}
+}
+```
+
+Every `widget:Update(dt)`, the widget moves the sprites from their current position towards their `wantedPosition` by `speed/dt`. `speed` is assigned whenever the script calls an animation, based on the initial position, `wantedPosition` and animation time.
+
+## Misc. stuff
 Text speed:
 * Slow: 1 character every 0.2 seconds.
 * Medium: 1 character every 0.1 seconds
-* Fast: 1 character every 0.05 seconds.
+* Fast: instant
