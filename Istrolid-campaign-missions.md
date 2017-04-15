@@ -13,3 +13,4 @@ Missions could temporarily unlock the unit best used to complete them; completin
 - [ ] Attack with bombers
 - [ ] Fight Dantes with Scorpion
 - [ ] Free-for-all
+- [ ] Tacnuke energy to break DDM line
