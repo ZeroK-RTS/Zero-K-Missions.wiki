@@ -8,4 +8,4 @@ Missions could temporarily unlock the unit best used to complete them; completin
 - [ ] Use Reapers to brute-force a defense line
 - [ ] Enemy has large starting mex advantage, raid them
 - [ ] You start with a Krow (or 2). The enemy starts with a lot. You'd better use your Krow well.
-- [ ] You start with a mostly complete Bertha nanoframe. Complete it an explode stuff.
+- [ ] You start with a mostly complete Bertha nanoframe. Complete it and explode stuff.
