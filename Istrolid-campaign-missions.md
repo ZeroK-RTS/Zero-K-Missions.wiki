@@ -9,3 +9,7 @@ Missions could temporarily unlock the unit best used to complete them; completin
 - [ ] Enemy has large starting mex advantage, raid them
 - [ ] You start with a Krow (or 2). The enemy starts with a lot. You'd better use your Krow well.
 - [ ] You start with a mostly complete Bertha nanoframe. Complete it and explode stuff.
+- [ ] Invade something with valkyrie/vindicator
+- [ ] Attack with bombers
+- [ ] Fight Dantes with Scorpion
+- [ ] Free-for-all
